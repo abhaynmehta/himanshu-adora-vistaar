@@ -1,0 +1,723 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Adora.style – Meta Ads Audit &amp; Relaunch Strategy</title>
+<style>
+  @page { size: A4; margin: 16mm 14mm 16mm 14mm; }
+  :root { --ink:#1d1d1f; --muted:#5f6368; --line:#e3e5e8; --brand:#8a5a44; --brand-soft:#f6efe9;
+          --red:#b42318; --red-soft:#fdecea; --amber:#b54708; --amber-soft:#fef4e6; --green:#067647; --green-soft:#e8f6ee; --blue-soft:#eef4fb; }
+  * { box-sizing: border-box; }
+  body { font-family: -apple-system, "Helvetica Neue", Helvetica, Arial, sans-serif; color: var(--ink); font-size: 10pt; line-height: 1.45; margin: 0; background:#fff; }
+  h1 { font-size: 26pt; margin: 0 0 6px; letter-spacing: -0.5px; }
+  h2 { font-size: 15pt; color: var(--brand); border-bottom: 2px solid var(--brand); padding-bottom: 4px; margin: 0 0 10px; }
+  h3 { font-size: 11.5pt; margin: 16px 0 6px; }
+  h4 { font-size: 10.5pt; margin: 12px 0 4px; color: var(--muted); text-transform: uppercase; letter-spacing: .4px; }
+  p { margin: 4px 0 8px; }
+  ul, ol { margin: 4px 0 8px; padding-left: 18px; }
+  li { margin: 2px 0; }
+  section { page-break-before: always; }
+  section.first { page-break-before: auto; }
+  table { width: 100%; border-collapse: collapse; margin: 6px 0 12px; font-size: 8.8pt; page-break-inside: auto; }
+  tr { page-break-inside: avoid; }
+  th { background: var(--brand-soft); text-align: left; font-weight: 600; padding: 5px 6px; border-bottom: 1px solid #d9c8bc; }
+  td { padding: 4px 6px; border-bottom: 1px solid var(--line); vertical-align: top; }
+  tr.hl td { background: var(--green-soft); font-weight: 600; }
+  tr.bad td { background: var(--red-soft); }
+  td.num, th.num { text-align: right; white-space: nowrap; }
+  .cover { height: 250mm; display: flex; flex-direction: column; justify-content: space-between; }
+  .cover .tag { display:inline-block; background: var(--brand); color:#fff; padding: 4px 10px; border-radius: 4px; font-size: 9pt; letter-spacing: .5px; }
+  .cover .sub { font-size: 13pt; color: var(--muted); margin-bottom: 24px; }
+  .meta-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 8px 24px; font-size: 9.5pt; }
+  .meta-grid div b { display:block; color: var(--muted); font-weight: 600; font-size: 8.5pt; text-transform: uppercase; letter-spacing: .4px; }
+  .box { border-radius: 6px; padding: 8px 12px; margin: 8px 0 12px; page-break-inside: avoid; }
+  .box.red { background: var(--red-soft); border-left: 4px solid var(--red); }
+  .box.amber { background: var(--amber-soft); border-left: 4px solid var(--amber); }
+  .box.green { background: var(--green-soft); border-left: 4px solid var(--green); }
+  .box.blue { background: var(--blue-soft); border-left: 4px solid #2f6fb2; }
+  .box b.t { display:block; margin-bottom: 2px; }
+  .kpis { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; margin: 8px 0 14px; }
+  .kpi { border: 1px solid var(--line); border-radius: 6px; padding: 8px 10px; }
+  .kpi .v { font-size: 15pt; font-weight: 700; }
+  .kpi .l { font-size: 8pt; color: var(--muted); text-transform: uppercase; letter-spacing: .3px; }
+  .kpi.bad .v { color: var(--red); }
+  .two { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+  .card { border: 1px solid var(--line); border-radius: 6px; padding: 10px 12px; margin: 8px 0 12px; page-break-inside: avoid; }
+  .card h3 { margin-top: 0; }
+  .pill { display:inline-block; font-size: 7.8pt; padding: 1px 6px; border-radius: 10px; font-weight: 600; }
+  .pill.r { background: var(--red-soft); color: var(--red); }
+  .pill.a { background: var(--amber-soft); color: var(--amber); }
+  .pill.g { background: var(--green-soft); color: var(--green); }
+  .muted { color: var(--muted); font-size: 8.8pt; }
+  .tl { border-left: 2px solid var(--brand); margin-left: 6px; padding-left: 14px; }
+  .tl div { margin: 0 0 8px; position: relative; page-break-inside: avoid; }
+  .tl div::before { content:""; position:absolute; left:-20px; top:4px; width:10px; height:10px; border-radius:50%; background: var(--brand); }
+  .tl b { color: var(--brand); }
+  .kv td:first-child { width: 34%; color: var(--muted); font-weight: 600; }
+  .footer-note { font-size: 8pt; color: var(--muted); margin-top: 18px; border-top: 1px solid var(--line); padding-top: 6px; }
+</style>
+</head>
+<body>
+
+<!-- COVER -->
+<section class="first cover">
+  <div>
+    <span class="tag">PERFORMANCE MARKETING AUDIT</span>
+    <h1 style="margin-top:18px;">Adora.style</h1>
+    <div class="sub">Meta Ads account audit, campaign journey &amp; relaunch strategy</div>
+    <div class="box blue" style="max-width:150mm;">
+      <b class="t">What this document covers</b>
+      How the Adora.style Meta ad account has been set up and has performed so far. It covers every campaign, ad set, ad, audience, location, age/gender and interest setting, plus the tracking, store and website data that explain the results, what we will and won't repeat, and how we recommend relaunching on a ₹30,000/month budget.
+    </div>
+  </div>
+  <div class="meta-grid">
+    <div><b>Prepared by</b>CTRL the Funnel</div>
+    <div><b>Date</b>19 November 2026</div>
+    <div><b>Ad account</b>Adora Style (684251521142531)</div>
+    <div><b>Dataset / pixel</b>Adora Style Dataset (1986330325249643)</div>
+    <div><b>Report period</b>1 Dec 2025 – 18 Nov 2026 (ads delivered on 18 days)</div>
+    <div><b>Planned budget</b>₹30,000/month (scalable to ₹50,000)</div>
+    <div><b>Sources</b>Meta Ads export, Ads Manager settings, Events Manager, Shopify orders, website audit, product catalogue</div>
+    <div><b>Our scope</b>Meta ads (hands-on) + Pixel/CAPI setup (add-on)</div>
+  </div>
+</section>
+
+<!-- 1. EXEC SUMMARY -->
+<section>
+  <h2>1. Executive summary</h2>
+  <div class="kpis">
+    <div class="kpi"><div class="v">₹9,806</div><div class="l">Total ad spend</div></div>
+    <div class="kpi bad"><div class="v">0</div><div class="l">Purchases tracked by Meta</div></div>
+    <div class="kpi"><div class="v">235</div><div class="l">Add to carts (Sep only)</div></div>
+    <div class="kpi"><div class="v">18</div><div class="l">Days ads actually ran</div></div>
+    <div class="kpi"><div class="v">₹5,375</div><div class="l">Real store revenue (7 orders)</div></div>
+    <div class="kpi"><div class="v">~₹768</div><div class="l">Average order value</div></div>
+    <div class="kpi bad"><div class="v">59%</div><div class="l">Of spend shown to men</div></div>
+    <div class="kpi"><div class="v">5.79%</div><div class="l">Best link CTR (Sep ad)</div></div>
+  </div>
+
+  <h3>The short version</h3>
+  <p>Adora.style is a new brand and the account shows an early, trial-and-error setup. Ads ran in short bursts (1–4 days each) with a different structure, location, age range and interest set every time. None of the campaigns could learn, and no campaign was ever optimised for a purchase. The product does attract interest (cheap clicks and add-to-carts in September), so the main gaps are <b>setup and tracking, not demand</b>.</p>
+
+  <h3>Key findings</h3>
+  <ol>
+    <li><b>Purchase has never been tracked.</b> The dataset receives PageView, ViewContent, Search and AddToCart, but no Purchase event. InitiateCheckout was added manually on 16 Oct and stopped firing after ~30 Oct.</li>
+    <li><b>No campaign optimised for Purchase.</b> Campaigns optimised for reach (awareness), View content or Add to cart. Meta found browsers, not buyers.</li>
+    <li><b>Structure was inconsistent and self-competing.</b> Same creative copied across 3 ad sets, two duplicate campaigns ([02] and [03]), and ad sets overlapping each other.</li>
+    <li><b>Targeting changed every time.</b> Locations went from all India → 8 metros → "South" → Kolkata only → 4 South states. Age ranged from 18–44 to 18–65+. Interests ranged from 3 jewellery interests to 20+ general lifestyle interests.</li>
+    <li><b>Advantage+ audience was on while interests were set.</b> With Advantage+ on, interests, age and gender become "suggestions" only, so the targeting that was chosen wasn't enforced. Gender was never locked, and 59% of the budget went to men.</li>
+    <li><b>The September campaign is the only real signal.</b> 5.79% link CTR, ₹1.80 per link click and 235 add-to-carts at ₹18.85 each. But only ~1 order followed, which points to tracking and checkout gaps.</li>
+    <li><b>Low AOV limits profitability.</b> 52% of products sell at ₹600–799 and most orders are a single item (~₹768). AOV needs to reach ~₹1,250–1,400 for paid ads to break even.</li>
+    <li><b>Website speed hurts ad traffic.</b> The homepage is ~12 MB and fully loads in ~11.8 seconds. About 60% of ad clicks never reached a product page.</li>
+  </ol>
+
+  <div class="box green"><b class="t">Verdict</b>Don't reuse or restart the old campaigns. Fix tracking (Purchase via Pixel + CAPI), then relaunch with one clean, consistent structure that optimises for Purchase, uses locked women 22–45 targeting, one fixed location set and 4–6 different creatives, and leads with 2-item combos to lift AOV.</div>
+</section>
+
+<!-- 2. SCOPE -->
+<section>
+  <h2>2. Scope &amp; data sources</h2>
+  <h3>Our role</h3>
+  <table>
+    <tr><th>Area</th><th>Role</th></tr>
+    <tr><td><b>Meta ads</b> (strategy, setup, running, optimisation, reporting)</td><td><span class="pill g">Hands-on, our core job</span></td></tr>
+    <tr><td><b>Pixel + Conversions API (CAPI)</b></td><td><span class="pill g">We set it up (add-on). Scheduled after data gathering, not yet done.</span></td></tr>
+    <tr><td><b>Creatives</b></td><td><span class="pill a">We give references, briefs and feedback. Adora's team produces them.</span></td></tr>
+    <tr><td><b>SEO</b></td><td><span class="pill a">We flag gaps. Adora's SEO person fixes them.</span></td></tr>
+    <tr><td><b>Website</b> (speed, product pages, checkout, WhatsApp)</td><td><span class="pill a">We flag what hurts ad conversion. Adora's team fixes it.</span></td></tr>
+  </table>
+
+  <h3>Data used in this audit</h3>
+  <table>
+    <tr><th>Source</th><th>What it gave us</th></tr>
+    <tr><td>Meta Ads export (1 Dec 2025 – 18 Nov 2026)</td><td>Spend, impressions, clicks, results, add-to-carts and ROAS by campaign, ad set, ad, age, gender and day</td></tr>
+    <tr><td>Ads Manager (ad set and ad settings)</td><td>Objectives, conversion events, Advantage+ settings, locations, age, gender, interests, placements, budgets, creatives and tracking</td></tr>
+    <tr><td>Events Manager</td><td>Which events the dataset receives, match quality, event history</td></tr>
+    <tr><td>Shopify orders</td><td>Every order on the store: real vs test, values, payment type</td></tr>
+    <tr><td>Website audit (adora.style)</td><td>Tracking tags, page speed, add-to-cart and checkout test, on-page issues</td></tr>
+    <tr><td>Product catalogue (145 products)</td><td>Price ranges, discounts and AOV potential</td></tr>
+  </table>
+  <p class="muted">Note: the Meta export is broken down by age, gender and day, so summed "reach" is overstated. It has no purchase, landing-page-view, video or placement columns, and no location breakdown. Location insights come from ad set names and settings only.</p>
+</section>
+
+<!-- 3. JOURNEY -->
+<section>
+  <h2>3. The account journey (timeline)</h2>
+  <div class="tl">
+    <div><b>6–9 Feb 2026 · [01] VM – Awareness</b><br>Awareness objective, 1 ad set "(01) Interest (18–54)", 1 ad. ₹620 spent: 3.2 lakh reach at ₹1.90 CPM, but 0.02% CTR and 68% of spend on men. Low-quality reach.</div>
+    <div><b>10–11 Feb · [02] and [03] Sales – Metro Cities</b><br>Two near-identical sales campaigns launched the same day: Interest–Metro, Open–Metro, Open–South (+ Open–Kolkata in [02]), with Video Ad 1 and Video Ad 2 repeated in each ad set. ₹1,591 spent, 0 tracked events, 79–93% of spend on men.</div>
+    <div><b>2–4 Mar · [04] Holi Campaign + [05] New Sales Campaign</b><br>Holi: 1 ad set, 1 Holi collection video. [05]: 3 ad sets each carrying the same "Dinner Date Essentials" video; Adset 3 took 90% of spend. ₹3,166 spent, 0 tracked events, 70–84% on men.</div>
+    <div><b>7 Jul · First order on the current store</b><br>The Shopify store (handle "adora-style-2") records order #1001. No orders exist from the Feb–Mar ad period.</div>
+    <div><b>2 Sep · Dataset shared</b><br>Adora Style Dataset shared with two new users (names start "vispo…" and "Jonit…").</div>
+    <div><b>11 &amp; 13 Sep · Organic posts later used as ads</b><br>Instagram collab post "Discover the tennis bracelet…" (with @shalinisachan0) and Facebook post "Crystal Leaf Tulip Bracelet".</div>
+    <div><b>14–18 Sep · "New Sales campaign" (the only campaign with tracked results)</b><br>₹4,429 spent in 4 days: 2,456 link clicks (5.79% CTR, ₹1.80 each), ~990 product views, 235 add-to-carts, 66% of spend on women. CPM rose from ₹80 to ₹219 and cost per add-to-cart from ₹13.7 to ₹45.5, then it was stopped. One order (#1007, ₹1,599, 17 Sep) falls in this window.</div>
+    <div><b>22 Sep – 6 Oct · Organic reels</b><br>"ADORA SALE IS LIVE!" (22 Sep), "Packed with love, made to sparkle" (24 Sep), "You came for a quick look… and fell in love" (6 Oct).</div>
+    <div><b>15 Oct · "Adora | Ear Rngs | 15 oct | piyush"</b><br>Created and switched on, but delivered ₹0 (4 impressions). Optimised for Add to cart, targeting only 4 South Indian states.</div>
+    <div><b>16 Oct · InitiateCheckout event added</b><br>Added manually in Events Manager by Himanshu Sachan. The event was last received ~30 Oct.</div>
+    <div><b>22–25 Oct · Traffic spike</b><br>Dataset events peaked at ~1,000/day with no ad spend. Likely organic or influencer traffic (source to confirm).</div>
+    <div><b>12 Oct – 19 Nov · No real orders</b><br>Last real order: #1011 (12 Oct, COD, still unfulfilled).</div>
+  </div>
+</section>
+
+<!-- 4. META PERFORMANCE -->
+<section>
+  <h2>4. Meta performance report</h2>
+  <h3>4.1 Account summary</h3>
+  <table class="kv">
+    <tr><td>Total spend</td><td>₹9,806 (Sales ₹9,186 · Awareness ₹620)</td></tr>
+    <tr><td>Campaigns</td><td>7, all currently stopped</td></tr>
+    <tr><td>Days with delivery</td><td>18 (6–11 Feb, 2–4 Mar, 14–18 Sep, 22 Oct)</td></tr>
+    <tr><td>Purchases tracked</td><td><b>0</b></td></tr>
+    <tr><td>Add to carts / product views</td><td>235 / ~990 (September campaign only)</td></tr>
+    <tr><td>Bid strategy</td><td>Highest volume (lowest cost) everywhere, no bid or cost caps</td></tr>
+    <tr><td>Attribution</td><td>7-day click, 1-day view (+ 1-day engaged view on sales campaigns)</td></tr>
+    <tr><td>Reported ROAS</td><td>87–181x. <b>Not real:</b> the value comes from product-view value, not sales. Ignore it.</td></tr>
+  </table>
+
+  <h3>4.2 Campaign performance</h3>
+  <table>
+    <tr><th>Campaign</th><th>Dates</th><th class="num">Spend</th><th class="num">Impr.</th><th class="num">Link clicks</th><th class="num">Link CTR</th><th class="num">CPC</th><th class="num">CPM</th><th>Results</th><th class="num">Men %</th></tr>
+    <tr class="bad"><td>[01] VM – Awareness</td><td>6–9 Feb</td><td class="num">₹620</td><td class="num">3,26,654</td><td class="num">15</td><td class="num">0.00%</td><td class="num">₹41.35</td><td class="num">₹1.90</td><td>3.2L reach</td><td class="num">68%</td></tr>
+    <tr><td>[02] Sales – Metro Cities</td><td>10–11 Feb</td><td class="num">₹1,287</td><td class="num">31,039</td><td class="num">202</td><td class="num">0.65%</td><td class="num">₹6.37</td><td class="num">₹41.46</td><td>0</td><td class="num">79%</td></tr>
+    <tr><td>[03] Sales – Metro Cities (duplicate)</td><td>10 Feb</td><td class="num">₹304</td><td class="num">2,798</td><td class="num">22</td><td class="num">0.79%</td><td class="num">₹13.82</td><td class="num">₹108.69</td><td>0</td><td class="num">93%</td></tr>
+    <tr><td>[04] Holi Campaign</td><td>2–4 Mar</td><td class="num">₹966</td><td class="num">30,356</td><td class="num">152</td><td class="num">0.50%</td><td class="num">₹6.36</td><td class="num">₹31.84</td><td>0</td><td class="num">70%</td></tr>
+    <tr class="bad"><td>[05] New Sales Campaign (Dinner Date)</td><td>2–4 Mar</td><td class="num">₹2,200</td><td class="num">63,938</td><td class="num">175</td><td class="num">0.27%</td><td class="num">₹12.57</td><td class="num">₹34.40</td><td>0</td><td class="num">84%</td></tr>
+    <tr class="hl"><td>New Sales campaign</td><td>14–18 Sep</td><td class="num">₹4,429</td><td class="num">42,401</td><td class="num">2,456</td><td class="num">5.79%</td><td class="num">₹1.80</td><td class="num">₹104.46</td><td>235 ATC · ~990 views</td><td class="num">34%</td></tr>
+    <tr><td>Adora | Ear Rngs | piyush</td><td>15 Oct →</td><td class="num">₹0</td><td class="num">4</td><td class="num">0</td><td class="num">–</td><td class="num">–</td><td class="num">–</td><td>Never delivered</td><td class="num">–</td></tr>
+  </table>
+  <p class="muted">CPC = cost per link click. "Results" for the Feb–Mar sales campaigns are blank: no conversion events reached Meta during those campaigns.</p>
+
+  <h3>4.3 Ad set performance</h3>
+  <table>
+    <tr><th>Campaign</th><th>Ad set</th><th class="num">Spend</th><th class="num">Link clicks</th><th class="num">Link CTR</th><th class="num">CPC</th><th class="num">CPM</th></tr>
+    <tr><td>[02]</td><td>Open – Metro</td><td class="num">₹388</td><td class="num">76</td><td class="num">0.69%</td><td class="num">₹5.11</td><td class="num">₹35.28</td></tr>
+    <tr><td>[02]</td><td>Interest – Metro</td><td class="num">₹385</td><td class="num">30</td><td class="num">0.54%</td><td class="num">₹12.83</td><td class="num">₹69.40</td></tr>
+    <tr><td>[02]</td><td>Open – South</td><td class="num">₹358</td><td class="num">82</td><td class="num">0.65%</td><td class="num">₹4.37</td><td class="num">₹28.60</td></tr>
+    <tr><td>[02]</td><td>Open – Kolkata</td><td class="num">₹155</td><td class="num">14</td><td class="num">0.72%</td><td class="num">₹11.08</td><td class="num">₹79.44</td></tr>
+    <tr><td>[03]</td><td>Interest – Metro</td><td class="num">₹124</td><td class="num">6</td><td class="num">0.61%</td><td class="num">₹20.58</td><td class="num">₹125.13</td></tr>
+    <tr><td>[03]</td><td>Open – South</td><td class="num">₹95</td><td class="num">7</td><td class="num">0.71%</td><td class="num">₹13.53</td><td class="num">₹95.83</td></tr>
+    <tr><td>[03]</td><td>Open – Metro</td><td class="num">₹86</td><td class="num">9</td><td class="num">1.09%</td><td class="num">₹9.55</td><td class="num">₹104.42</td></tr>
+    <tr><td>[04]</td><td>Holi Adset</td><td class="num">₹966</td><td class="num">152</td><td class="num">0.50%</td><td class="num">₹6.36</td><td class="num">₹31.84</td></tr>
+    <tr><td>[05]</td><td>Adset 1</td><td class="num">₹126</td><td class="num">7</td><td class="num">0.19%</td><td class="num">₹18.06</td><td class="num">₹33.57</td></tr>
+    <tr><td>[05]</td><td>Adset 2</td><td class="num">₹96</td><td class="num">4</td><td class="num">0.16%</td><td class="num">₹24.12</td><td class="num">₹38.28</td></tr>
+    <tr><td>[05]</td><td>Adset 3</td><td class="num">₹1,977</td><td class="num">164</td><td class="num">0.28%</td><td class="num">₹12.05</td><td class="num">₹34.29</td></tr>
+    <tr><td>[01]</td><td>Interest (18–54)</td><td class="num">₹620</td><td class="num">15</td><td class="num">0.00%</td><td class="num">₹41.35</td><td class="num">₹1.90</td></tr>
+    <tr class="hl"><td>New Sales</td><td>New Sales ad set</td><td class="num">₹4,429</td><td class="num">2,456</td><td class="num">5.79%</td><td class="num">₹1.80</td><td class="num">₹104.46</td></tr>
+  </table>
+  <p class="muted">Open (no interest) ad sets got cheaper clicks than interest ad sets in the same campaign (Open–South ₹4.37 and Open–Metro ₹5.11 vs Interest–Metro ₹12.83).</p>
+
+  <h3>4.4 Ad / creative performance</h3>
+  <table>
+    <tr><th>Creative</th><th>Format</th><th class="num">Spend</th><th class="num">Link clicks</th><th class="num">Link CTR</th><th class="num">CPC</th><th>Verdict</th></tr>
+    <tr class="hl"><td>New Sales ad (Sep)</td><td>Existing posts (IG collab + FB post)</td><td class="num">₹4,429</td><td class="num">2,456</td><td class="num">5.79%</td><td class="num">₹1.80</td><td>Winner</td></tr>
+    <tr><td>Video Ad 2 (Metro)</td><td>Video</td><td class="num">₹721</td><td class="num">134</td><td class="num">0.63%</td><td class="num">₹5.38</td><td>Best of Feb</td></tr>
+    <tr><td>Holi collection</td><td>Video</td><td class="num">₹966</td><td class="num">152</td><td class="num">0.50%</td><td class="num">₹6.36</td><td>Average, seasonal</td></tr>
+    <tr><td>Carousel Ad (Kolkata)</td><td>Carousel</td><td class="num">₹155</td><td class="num">14</td><td class="num">0.72%</td><td class="num">₹11.08</td><td>Too little data</td></tr>
+    <tr><td>Video Ad 1 (Metro)</td><td>Video</td><td class="num">₹714</td><td class="num">76</td><td class="num">0.72%</td><td class="num">₹9.40</td><td>Expensive clicks</td></tr>
+    <tr class="bad"><td>Dinner Date Essentials</td><td>Video</td><td class="num">₹2,200</td><td class="num">175</td><td class="num">0.27%</td><td class="num">₹12.57</td><td>Worst: weakest hook</td></tr>
+    <tr class="bad"><td>New Awareness ad</td><td>–</td><td class="num">₹620</td><td class="num">15</td><td class="num">0.00%</td><td class="num">₹41.35</td><td>Junk reach</td></tr>
+  </table>
+
+  <h3>4.5 September campaign, day by day</h3>
+  <table>
+    <tr><th>Day</th><th class="num">Spend</th><th class="num">CPM</th><th class="num">Link CTR</th><th class="num">Add to carts</th><th class="num">Cost / ATC</th></tr>
+    <tr><td>14 Sep</td><td class="num">₹302</td><td class="num">₹80</td><td class="num">1.94%</td><td class="num">22</td><td class="num">₹13.72</td></tr>
+    <tr><td>15 Sep</td><td class="num">₹1,505</td><td class="num">₹70</td><td class="num">6.14%</td><td class="num">81</td><td class="num">₹18.58</td></tr>
+    <tr><td>16 Sep</td><td class="num">₹1,802</td><td class="num">₹134</td><td class="num">6.41%</td><td class="num">106</td><td class="num">₹17.00</td></tr>
+    <tr class="bad"><td>17 Sep</td><td class="num">₹820</td><td class="num">₹219</td><td class="num">5.52%</td><td class="num">18</td><td class="num">₹45.53</td></tr>
+  </table>
+  <div class="box amber"><b class="t">Two things to note</b>
+    <ul>
+      <li>CPM tripled and cost per add-to-cart more than doubled within 4 days. The audience was saturating quickly, and the campaign was stopped instead of being refreshed.</li>
+      <li>Daily spend (₹1,500–1,800) was higher than the ₹600/day budget seen in the settings, and results were reported as both View content and Add to cart. This suggests <b>two campaigns with the same default name "New Sales campaign" ran together</b> (one optimised for View content, one for Add to cart), and the export merges them.</li>
+    </ul>
+  </div>
+</section>
+
+<!-- 5. AUDIENCE PERFORMANCE -->
+<section>
+  <h2>5. Audience performance</h2>
+  <h3>5.1 Gender (all campaigns)</h3>
+  <table>
+    <tr><th>Gender</th><th class="num">Spend</th><th class="num">% of spend</th><th class="num">Impressions</th></tr>
+    <tr class="bad"><td>Male</td><td class="num">₹5,743</td><td class="num">59%</td><td class="num">3,47,842</td></tr>
+    <tr><td>Female</td><td class="num">₹4,031</td><td class="num">41%</td><td class="num">1,48,349</td></tr>
+    <tr><td>Unknown</td><td class="num">₹32</td><td class="num">&lt;1%</td><td class="num">999</td></tr>
+  </table>
+  <div class="box red"><b class="t">Why the money went to men</b>In Feb–Mar no conversion events reached Meta, and gender was never locked. Meta optimised blind and delivered to the cheapest impressions, which were mostly men (70–93% of spend). Once events started flowing in September, delivery shifted to 66% women.</div>
+
+  <h3>5.2 Age (all campaigns)</h3>
+  <table>
+    <tr><th>Age</th><th class="num">Spend</th><th class="num">Link CTR</th><th class="num">CPC</th><th class="num">ATC</th><th class="num">Cost / ATC</th></tr>
+    <tr><td>18–24</td><td class="num">₹2,723</td><td class="num">0.22%</td><td class="num">₹3.56</td><td class="num">41</td><td class="num">₹66.42</td></tr>
+    <tr><td>25–34</td><td class="num">₹3,464</td><td class="num">1.03%</td><td class="num">₹3.25</td><td class="num">100</td><td class="num">₹34.64</td></tr>
+    <tr><td>35–44</td><td class="num">₹1,881</td><td class="num">1.79%</td><td class="num">₹3.41</td><td class="num">28</td><td class="num">₹67.17</td></tr>
+    <tr><td>45–54</td><td class="num">₹883</td><td class="num">2.59%</td><td class="num">₹3.22</td><td class="num">31</td><td class="num">₹28.50</td></tr>
+    <tr><td>55–64</td><td class="num">₹563</td><td class="num">3.48%</td><td class="num">₹2.74</td><td class="num">25</td><td class="num">₹22.50</td></tr>
+    <tr><td>65+</td><td class="num">₹291</td><td class="num">3.09%</td><td class="num">₹1.82</td><td class="num">10</td><td class="num">₹29.10</td></tr>
+  </table>
+  <p class="muted">The high CTR at 55+ is probably accidental taps, which are common in older age groups. It isn't a buying signal.</p>
+
+  <h3>5.3 Age × gender (September campaign only, the only one with tracking)</h3>
+  <table>
+    <tr><th>Segment</th><th class="num">Spend</th><th class="num">ATC</th><th class="num">Cost / ATC</th><th>Read</th></tr>
+    <tr class="hl"><td>Women 25–34</td><td class="num">₹604</td><td class="num">53</td><td class="num">₹11.40</td><td>Best segment</td></tr>
+    <tr><td>Men 25–34</td><td class="num">₹511</td><td class="num">47</td><td class="num">₹10.88</td><td>Possible gift buyers (unverified)</td></tr>
+    <tr><td>Men 18–24</td><td class="num">₹380</td><td class="num">33</td><td class="num">₹11.53</td><td>Possible gift buyers (unverified)</td></tr>
+    <tr><td>Women 55–64</td><td class="num">₹408</td><td class="num">21</td><td class="num">₹19.43</td><td>Decent</td></tr>
+    <tr><td>Women 45–54</td><td class="num">₹634</td><td class="num">27</td><td class="num">₹23.48</td><td>Decent</td></tr>
+    <tr><td>Women 18–24</td><td class="num">₹212</td><td class="num">8</td><td class="num">₹26.44</td><td>Weak</td></tr>
+    <tr class="bad"><td>Women 35–44</td><td class="num">₹899</td><td class="num">19</td><td class="num">₹47.30</td><td>Most spend, poor return</td></tr>
+    <tr><td>Men 35+</td><td class="num">₹609</td><td class="num">21</td><td class="num">₹29.00</td><td>Weak</td></tr>
+  </table>
+
+  <h3>5.4 Location</h3>
+  <p>The export has no location breakdown. From the Feb ad set names: Open–South had the cheapest clicks (₹4.37), then Open–Metro (₹5.11), Open–Kolkata (₹11.08) and Interest–Metro (₹12.83). No conversion data exists by location.</p>
+</section>
+
+<!-- 6. CAMPAIGN SETUP REVIEW -->
+<section>
+  <h2>6. Campaign setup review (Ads Manager settings)</h2>
+  <p>All campaigns are currently stopped. This section records exactly how each was set up, so we know what to repeat and what to avoid.</p>
+
+  <h3>6.1 Account structure</h3>
+  <table>
+    <tr><th>Campaign</th><th>Ad sets</th><th>Ads per ad set</th><th>Optimised for</th><th>Advantage+</th></tr>
+    <tr><td>[01] VM – Awareness</td><td>1: "(01) Interest (18–54)"</td><td>1: New Awareness ad</td><td>Reach (awareness)</td><td>–</td></tr>
+    <tr class="bad"><td>[02] Sales – Metro Cities</td><td>4: Interest–Metro, Open–Metro, Open–South, Open–Kolkata</td><td>Same Video Ad 1 + 2 in three ad sets; Carousel in Kolkata</td><td>Sales (no events tracked)</td><td>–</td></tr>
+    <tr class="bad"><td>[03] Sales – Metro Cities</td><td>3: Interest–Metro, Open–Metro, Open–South</td><td>Same Video Ad 1 + 2</td><td>Sales (no events tracked)</td><td>–</td></tr>
+    <tr><td>[04] Holi Campaign</td><td>1: Holi Adset</td><td>1: Holi collection video</td><td>Sales (no events tracked)</td><td>–</td></tr>
+    <tr class="bad"><td>[05] New Sales Campaign</td><td>3: Adset 1, 2, 3</td><td>Same "Dinner Date Essentials" video in all 3</td><td>Sales (no events tracked)</td><td>–</td></tr>
+    <tr><td>New Sales campaign, version A</td><td>1: New Sales ad set</td><td>1: New Sales ad</td><td><b>View content</b></td><td>Advantage+ sales <b>ON</b></td></tr>
+    <tr><td>New Sales campaign, version B</td><td>1: New Sales ad set</td><td>1: New Sales ad</td><td><b>Add to cart</b></td><td>Advantage+ sales <b>OFF</b>, placements <b>OFF</b></td></tr>
+    <tr><td>Adora | Ear Rngs | 15 oct | piyush</td><td>1: "interset"</td><td>1: "ear rings"</td><td><b>Add to cart</b></td><td>Advantage+ sales <b>ON</b></td></tr>
+  </table>
+  <p class="muted">Events Manager confirms: ViewContent is used by 1 ad set and AddToCart by 2 ad sets. No ad set uses Purchase.</p>
+
+  <div class="card">
+    <h3>6.2 "Adora | Ear Rngs | 15 oct | piyush" → ad set "interset" → ad "ear rings"</h3>
+    <table class="kv">
+      <tr><td>Campaign type</td><td>Advantage+ sales campaign: On</td></tr>
+      <tr><td>Customer lifecycle strategy</td><td>Get conversions from all audiences</td></tr>
+      <tr><td>Conversion location</td><td>Website</td></tr>
+      <tr><td>Performance goal</td><td>Maximise number of conversions</td></tr>
+      <tr><td>Dataset</td><td>Adora Style Dataset</td></tr>
+      <tr><td>Conversion event</td><td><b>Add to cart</b></td></tr>
+      <tr><td>Attribution model</td><td>Standard</td></tr>
+      <tr><td>Cost per result goal / Value rules</td><td>None / Not enabled</td></tr>
+      <tr><td>Schedule</td><td>Start 15 Oct 2026, 17:36 IST; no end date; no ad set spending limits</td></tr>
+      <tr><td>Audience</td><td>Advantage+ audience <b>on</b>; controls: no advertising settings set</td></tr>
+      <tr><td>Locations</td><td><b>India: Andhra Pradesh, Kerala, Karnataka, Tamil Nadu only</b></td></tr>
+      <tr><td>Minimum age</td><td>18; unknown age on WhatsApp: <b>included</b></td></tr>
+      <tr><td>Suggested age</td><td>18–65+</td></tr>
+      <tr><td>Suggested gender</td><td>Women (a suggestion only, not enforced)</td></tr>
+      <tr><td>Suggested detailed targeting</td><td>Interests: Earring (jewellery), Jewellery (clothing), Fashion accessories; Behaviour: Engaged shoppers</td></tr>
+      <tr><td>Custom audiences / exclusions</td><td>None / None</td></tr>
+      <tr><td>Languages / app install status</td><td>All languages / Any</td></tr>
+      <tr><td>Result</td><td>Delivered ₹0 (4 impressions on 22 Oct)</td></tr>
+    </table>
+    <p class="muted">Read: limiting a brand-new account to 4 southern states, optimising for Add to cart, and leaving gender as a suggestion is the opposite of what a new account needs.</p>
+  </div>
+
+  <div class="card">
+    <h3>6.3 "New Sales campaign" → "New Sales ad set": version A</h3>
+    <table class="kv">
+      <tr><td>Campaign type</td><td>Advantage+ sales campaign: On</td></tr>
+      <tr><td>Budget</td><td>Campaign budget <b>₹600/day</b>, no ad set spending limits</td></tr>
+      <tr><td>Start date</td><td>14 Sep 2026, 20:02 IST</td></tr>
+      <tr><td>Conversion location / goal</td><td>Website / Maximise number of conversions</td></tr>
+      <tr><td>Dataset / conversion event</td><td>Adora Style Dataset / <b>View content</b></td></tr>
+      <tr><td>Attribution</td><td>Standard (7-day click, 1-day engaged view, 1-day view), count all conversions</td></tr>
+      <tr><td>Cost goal / value rules</td><td>None / Not enabled</td></tr>
+      <tr><td>Saved audience</td><td><b>"Holi – Aged"</b> (a Holi-season audience reused in September)</td></tr>
+      <tr><td>Locations</td><td>India</td></tr>
+      <tr><td>Minimum age</td><td>18; unknown age on WhatsApp: excluded</td></tr>
+      <tr><td>Suggested age</td><td>25–45</td></tr>
+      <tr><td>Suggested gender</td><td>Not set</td></tr>
+      <tr><td>Suggested detailed targeting (20+ interests)</td><td>Cosmetics, Forever 21, Earring, Costume (clothing), Fashion and style, Ring, Handbags, Shopping, Jewellery, Art jewellery, Online shopping, Fashion accessories, Bracelet, Costume jewellery, Fragrances, Street fashion, Clothing, Artificial nails, Necklace, Pendant, Myntra.com, Myntra, Women's clothing, Skin care; Behaviour: Engaged shoppers</td></tr>
+      <tr><td>Other</td><td>Live video ad: off; household income targeting not used</td></tr>
+    </table>
+  </div>
+
+  <div class="card">
+    <h3>6.4 "New Sales campaign" → "New Sales ad set": version B</h3>
+    <table class="kv">
+      <tr><td>Campaign type</td><td>Advantage+ sales campaign: <b>Off</b></td></tr>
+      <tr><td>Placements</td><td>Advantage+ placements <b>off</b> (manual placements)</td></tr>
+      <tr><td>Conversion location / goal</td><td>Website / Maximise number of conversions</td></tr>
+      <tr><td>Dataset / conversion event</td><td>Adora Style Dataset / <b>Add to cart</b></td></tr>
+      <tr><td>Attribution</td><td>Standard</td></tr>
+      <tr><td>Saved audience</td><td><b>"Adora Style"</b></td></tr>
+      <tr><td>Locations</td><td><b>8 metros:</b> Delhi, Ahmedabad, Mumbai, Pune, Bengaluru, Chennai, Kolkata, Hyderabad</td></tr>
+      <tr><td>Minimum age</td><td>18</td></tr>
+      <tr><td>Suggested age</td><td>18–44</td></tr>
+      <tr><td>Suggested gender</td><td>Not set</td></tr>
+      <tr><td>Suggested detailed targeting</td><td>Interests: Shopping, Online shopping, Fashion accessories; Behaviour: Engaged shoppers</td></tr>
+    </table>
+  </div>
+
+  <div class="card">
+    <h3>6.5 Ad level: "New Sales ad" (the September winner)</h3>
+    <table class="kv">
+      <tr><td>Identity</td><td>Facebook Page: Adora.style · Instagram: itsadora.style · Threads: uses the Instagram account</td></tr>
+      <tr><td>WhatsApp number on ad</td><td>A personal number labelled "Shweta" (confirm this is intended)</td></tr>
+      <tr><td>Partnership ad</td><td><b>Off</b> (although one creative is a collab post)</td></tr>
+      <tr><td>Ad setup</td><td>Use existing post</td></tr>
+      <tr><td>Creative 1</td><td>Instagram collab post with @shalinisachan0: "Discover the tennis bracelet…" (11 Sep 2026, post 18168047260459698). Both identities shown in the header.</td></tr>
+      <tr><td>Creative 2</td><td>Facebook post "Crystal Leaf Tulip Bracelet" (13 Sep 2026, post 122183317040923865): product shot + on-hand shot</td></tr>
+      <tr><td>Multi-advertiser ads</td><td><b>On</b> (ad can appear next to other brands, including competitors)</td></tr>
+      <tr><td>Call to action</td><td>Shop now (no call or messaging button)</td></tr>
+      <tr><td>Shop / promotions</td><td>Use shop to personalise buyer journey: off · Promo codes: off · Email sign-up offers: off</td></tr>
+      <tr><td>Interactive experiences</td><td>On: reveal details over time, show spotlights</td></tr>
+      <tr><td>Enhancements</td><td>Site links and website highlights on; summaries off. Formats: carousel and collection on. Advantage+ creative enhancements 4/5 on (adapt multi-image format, relevant comments, +1); Enhance CTA off.</td></tr>
+      <tr><td>Tracking</td><td>Website events: Adora Style Dataset ✓ · App / offline events: off · <b>URL parameters (UTMs): empty</b> · Third-party reporting: not connected</td></tr>
+      <tr><td>Status flags</td><td><b>"Unpublished edits"</b> on the ad (someone edited it but did not publish). "Payment error" label in the Ads Manager header. "Review defaults: 8". One preview warning.</td></tr>
+    </table>
+  </div>
+
+  <div class="card">
+    <h3>6.6 Organic reels Meta suggests as ad candidates</h3>
+    <table>
+      <tr><th>Reel</th><th>Date</th><th class="num">Likes</th><th class="num">Comments</th></tr>
+      <tr class="hl"><td>"You came for a quick look… and fell in love"</td><td>6 Oct 2026</td><td class="num">58</td><td class="num">1</td></tr>
+      <tr><td>"Packed with love, made to sparkle ✨"</td><td>24 Sep 2026</td><td class="num">51</td><td class="num">3</td></tr>
+      <tr><td>"✨ ADORA SALE IS LIVE! ✨ Your favo…"</td><td>22 Sep 2026</td><td class="num">27</td><td class="num">1</td></tr>
+    </table>
+  </div>
+</section>
+
+<!-- 7. WHAT WENT WRONG -->
+<section>
+  <h2>7. What went wrong: structural issues</h2>
+  <table>
+    <tr><th style="width:22%">Issue</th><th style="width:45%">Evidence</th><th>Impact</th></tr>
+    <tr><td><b>1. Same creative copied across ad sets</b></td><td>[05]: 3 ad sets with the same Dinner Date video. [02]/[03]: Video Ad 1 + 2 repeated in every ad set.</td><td>Ad sets bid against each other in the same auction and split a tiny budget. Adset 3 took 90%; the others learned nothing.</td></tr>
+    <tr><td><b>2. Duplicate campaigns</b></td><td>[02] and [03]: same ad sets, same videos, same start date (10 Feb). Two "New Sales campaign"s in September.</td><td>Self-competition; results impossible to read.</td></tr>
+    <tr><td><b>3. Overlapping audiences</b></td><td>Interest–Metro and Open–Metro in the same campaign (open targeting already includes the interest audience).</td><td>Higher CPMs, wasted budget.</td></tr>
+    <tr><td><b>4. Location changed every time</b></td><td>All India → 8 metros → "South" → Kolkata only → AP, Kerala, Karnataka, TN only.</td><td>No learning carried from one campaign to the next; no basis for location decisions.</td></tr>
+    <tr><td><b>5. Vague, inconsistent interests</b></td><td>One ad set: 20+ lifestyle interests (cosmetics, fragrances, artificial nails, skincare, handbags, Forever 21, Myntra). Another: 3 jewellery interests. Another: shopping only.</td><td>"Every woman who shops online" rather than jewellery buyers. Different every time.</td></tr>
+    <tr><td><b>6. Advantage+ mixed with manual targeting</b></td><td>Advantage+ audience on with interests, age and gender added as "suggestions". Advantage+ sales campaign on in some campaigns, off in others. Advantage+ placements off in one.</td><td>The chosen targeting wasn't enforced (Meta can go beyond suggestions), and results can't be compared across campaigns.</td></tr>
+    <tr><td><b>7. Gender never locked</b></td><td>Gender "not set" or only a suggestion in every ad set.</td><td>59% of total spend (₹5,743) went to men.</td></tr>
+    <tr><td><b>8. Age all over the place</b></td><td>18–54, 25–45, 18–44, 18–65+. Unknown WhatsApp age included in one, excluded in another.</td><td>No consistent core audience.</td></tr>
+    <tr><td><b>9. Wrong optimisation events</b></td><td>Reach → (no events) → View content → Add to cart. Never Purchase.</td><td>Meta found browsers and cart-adders, not buyers.</td></tr>
+    <tr><td><b>10. Stop-start delivery</b></td><td>Every campaign ran 1–4 days, then stopped. 18 active days in ~10 months.</td><td>Never exited the learning phase.</td></tr>
+    <tr><td><b>11. Awareness spend on low-quality reach</b></td><td>₹1.90 CPM, 0.02% CTR, 68% men.</td><td>₹620 with no business value.</td></tr>
+    <tr><td><b>12. Setup hygiene</b></td><td>Multi-advertiser ads on; no UTMs; partnership ad off on a collab post; names like "interset", default "New Sales" names, "Holi – Aged" reused in September; unpublished edits left on an ad.</td><td>Brand shown next to competitors, no GA4 attribution, confusing account.</td></tr>
+  </table>
+</section>
+
+<!-- 8. TRACKING -->
+<section>
+  <h2>8. Tracking status (Events Manager)</h2>
+  <h3>8.1 Dataset overview</h3>
+  <table class="kv">
+    <tr><td>Datasets in Adora's business</td><td>One: Adora Style Dataset (1986330325249643)</td></tr>
+    <tr><td>Events, last 28 days</td><td>6.5K</td></tr>
+    <tr><td>Sources</td><td>Conversions API + Meta pixel (both sending)</td></tr>
+    <tr><td>Setup progress</td><td>50%: pixel set up ✓, "Set up events" not completed</td></tr>
+    <tr><td>Diagnostics</td><td>Badge shows 1, but no active error when opened</td></tr>
+  </table>
+
+  <h3>8.2 Events received (22 Oct – 18 Nov 2026)</h3>
+  <table>
+    <tr><th>Event</th><th>Status</th><th>Used by</th><th>Integration</th><th>Match quality</th><th class="num">Total</th><th>Last received</th></tr>
+    <tr><td>PageView</td><td>Active</td><td>–</td><td>Multiple</td><td>6.1/10 (update recommended)</td><td class="num">3.5K</td><td>2 hours ago</td></tr>
+    <tr><td>View content</td><td>Active</td><td>1 ad set</td><td>Multiple</td><td>6.1/10 (update recommended)</td><td class="num">1.8K</td><td>1 day ago</td></tr>
+    <tr><td>Search</td><td>No recent activity</td><td>–</td><td>Multiple</td><td>–</td><td class="num">602</td><td>7 days ago</td></tr>
+    <tr><td>Add to cart</td><td>Active</td><td>2 ad sets</td><td>Multiple</td><td>6.1/10</td><td class="num">133</td><td>2 hours ago</td></tr>
+    <tr class="bad"><td>Initiate checkout</td><td>No recent activity</td><td>–</td><td>Multiple</td><td>–</td><td class="num">16</td><td>19 days ago</td></tr>
+    <tr class="bad"><td><b>Purchase</b></td><td colspan="6"><b>Not present in the dataset</b></td></tr>
+  </table>
+  <p>Event volume peaked at ~1,000/day around 23–25 Oct (no ad spend then), then fell close to zero from early November.</p>
+
+  <h3>8.3 Dataset history</h3>
+  <table>
+    <tr><th>Date</th><th>Activity</th><th>By</th></tr>
+    <tr><td>16 Oct, 11:42</td><td>Event updated: new event "Initiate checkout" added</td><td>Himanshu Sachan</td></tr>
+    <tr><td>2 Sep, 14:37</td><td>Dataset shared with new users ("vispo…", "Jonit…", several entries)</td><td>Meta</td></tr>
+  </table>
+
+  <h3>8.4 Diagnosis</h3>
+  <ul>
+    <li><b>Storefront tracking works:</b> PageView, ViewContent, AddToCart from browser and server, match quality 6.1.</li>
+    <li><b>Checkout tracking is broken:</b> no Purchase event, and InitiateCheckout (added manually on 16 Oct) stopped ~30 Oct. It didn't fire during our checkout test.</li>
+    <li><b>A second pixel (2574268983010338) fires on the website</b> but doesn't belong to Adora's business. Someone else's account may be collecting Adora's site data.</li>
+    <li><b>GA4 (G-PFPGNVBXQW) fires add_to_cart twice per click.</b> This inflates add-to-cart counts and may explain part of the "235 ATC → 1 order" gap.</li>
+  </ul>
+  <div class="box blue"><b class="t">Planned fix (Pixel + CAPI, our add-on, scheduled after data gathering)</b>
+    Connect Shopify's Facebook &amp; Instagram channel to the existing dataset with data sharing set to Maximum. Remove the manual InitiateCheckout event and the unknown second pixel. Place a test order to confirm AddToCart → InitiateCheckout → Purchase each fire once with a ₹ value from browser + server. Then raise match quality to 8+.</div>
+</section>
+
+<!-- 9. SHOPIFY -->
+<section>
+  <h2>9. Store sales vs ad spend (Shopify)</h2>
+  <table>
+    <tr><th>Order</th><th>Date</th><th class="num">Total</th><th>Payment</th><th>Status</th><th>Type</th></tr>
+    <tr><td>#1001</td><td>7 Jul</td><td class="num">₹481.40</td><td>Paid</td><td>Delivered</td><td>Real</td></tr>
+    <tr><td>#1002</td><td>15 Jul</td><td class="num">₹0</td><td>Voided</td><td>–</td><td>Test</td></tr>
+    <tr><td>#1003</td><td>17 Jul</td><td class="num">₹369.50</td><td>Paid</td><td>Delivered</td><td>Real (repeat customer)</td></tr>
+    <tr><td>#1004</td><td>14 Aug</td><td class="num">₹0</td><td>–</td><td>–</td><td>Test / internal</td></tr>
+    <tr><td>#1005</td><td>17 Aug</td><td class="num">₹0</td><td>Voided</td><td>–</td><td>Test</td></tr>
+    <tr><td>#1006</td><td>7 Sep</td><td class="num">₹1,120.05</td><td>Paid</td><td>Delivered (3 items)</td><td>Real</td></tr>
+    <tr class="hl"><td>#1007</td><td>17 Sep</td><td class="num">₹1,599.00</td><td>Paid</td><td>Delivered</td><td>Real (during Sep ads)</td></tr>
+    <tr><td>#1008</td><td>26 Sep</td><td class="num">₹369.00</td><td>Paid</td><td>Fulfilled</td><td>Real (confirm if internal)</td></tr>
+    <tr><td>#1009</td><td>28 Sep</td><td class="num">₹0</td><td>–</td><td>–</td><td>Test / internal</td></tr>
+    <tr><td>#1010</td><td>30 Sep</td><td class="num">₹697.05</td><td>COD, pending</td><td>Fulfilled</td><td>Real</td></tr>
+    <tr><td>#1011</td><td>12 Oct</td><td class="num">₹739.00</td><td>COD, pending</td><td>Unfulfilled</td><td>Real (confirm if internal)</td></tr>
+    <tr><td>#1012</td><td>19 Oct</td><td class="num">₹0</td><td>Voided</td><td>–</td><td>Test</td></tr>
+  </table>
+  <div class="two">
+    <div>
+      <table class="kv">
+        <tr><td>Total orders</td><td>12 (5 test / ₹0)</td></tr>
+        <tr><td>Real orders</td><td>7</td></tr>
+        <tr><td>Real revenue</td><td>₹5,375</td></tr>
+        <tr><td>AOV</td><td>~₹768 (mostly 1 item)</td></tr>
+        <tr><td>COD share</td><td>2 of 7, both still pending</td></tr>
+      </table>
+    </div>
+    <div>
+      <table>
+        <tr><th>Ad period</th><th class="num">Spend</th><th class="num">Orders*</th></tr>
+        <tr><td>Feb–Mar campaigns</td><td class="num">₹5,377</td><td class="num">0</td></tr>
+        <tr><td>14–17 Sep campaign</td><td class="num">₹4,429</td><td class="num">1 (₹1,599)</td></tr>
+      </table>
+      <p class="muted">*Orders within the ad dates + 7-day click window. Best case for September: ROAS 0.36, ₹4,429 per order.</p>
+    </div>
+  </div>
+  <div class="box amber"><b class="t">Operational flags for Adora's team</b>#1011 has been unfulfilled for 5+ weeks. #1010 (COD) shows payment pending 7 weeks after fulfilment (delivered or returned?). Check abandoned checkouts: 16 checkouts were started in the last 28 days with no orders.</div>
+</section>
+
+<!-- 10. WEBSITE -->
+<section>
+  <h2>10. Website &amp; funnel audit (flags for Adora's team)</h2>
+  <h3>10.1 Funnel</h3>
+  <table>
+    <tr><th>Stage</th><th>Data</th><th>Read</th></tr>
+    <tr><td>Ad click → product view</td><td>2,456 link clicks → ~990 views (Sep)</td><td class="num"><span class="pill r">~60% lost</span></td></tr>
+    <tr><td>Product view → add to cart</td><td>1.8K → 133 (last 28 days)</td><td><span class="pill g">7.4%, normal</span></td></tr>
+    <tr><td>Add to cart → checkout</td><td>133 → 16</td><td><span class="pill r">12%, very low</span></td></tr>
+    <tr><td>Checkout → purchase</td><td>16 → 0 tracked (no real orders in this period)</td><td><span class="pill r">Broken / untracked</span></td></tr>
+  </table>
+
+  <h3>10.2 Findings</h3>
+  <table>
+    <tr><th>Area</th><th>Finding</th><th>Owner</th></tr>
+    <tr><td>Speed</td><td>Homepage ~12 MB, ~200 requests, 345 images. DOMContentLoaded 4.7–7 s, full load ~11.8 s (first paint ~1.5 s). Five 1080p videos (~2.9 MB each) are the main cause; 35 images not lazy-loaded.</td><td>Website team</td></tr>
+    <tr><td>Product URL</td><td>/wide-statement-cuff-bracelet shows "Adjustable Petal Cuff Bracelet". Check the redirect or handle.</td><td>Website team</td></tr>
+    <tr><td>WhatsApp</td><td>No WhatsApp chat or link on the site. That's a trust gap for COD-heavy Indian buyers.</td><td>Website team</td></tr>
+    <tr><td>SEO</td><td>No H1 on homepage; 45 images without alt text. Product schema valid; robots.txt and sitemap OK.</td><td>Adora SEO person</td></tr>
+    <tr><td>Cart &amp; checkout</td><td>Add to cart works and opens a drawer with a free-gift progress bar. Checkout works with Razorpay (UPI, card, wallets) and COD (₹47 COD fee).</td><td>–</td></tr>
+    <tr><td>Trust</td><td>Reviews block on product pages; "trusted by" section on homepage.</td><td>–</td></tr>
+    <tr><td>Tracking tags</td><td>Two Meta pixels; GA4 G-PFPGNVBXQW (page_view, view_item, add_to_cart ×2); Google tag GT-NGMLJ9S4. No console errors seen.</td><td>Us (Pixel/CAPI)</td></tr>
+  </table>
+  <div class="box green"><b class="t">Quick workaround we control</b>Send ads to product or collection pages instead of the homepage. That avoids the 12 MB homepage without any developer work.</div>
+</section>
+
+<!-- 11. CATALOGUE & AOV -->
+<section>
+  <h2>11. Catalogue, pricing &amp; AOV</h2>
+  <p>145 products, 128 in stock. Prices are current selling prices after the store-wide discount (18–24% off every product, ~20% on average).</p>
+  <div class="two">
+    <div>
+      <table>
+        <tr><th>Category</th><th class="num">Items</th><th class="num">Median</th><th class="num">Range</th></tr>
+        <tr><td>Necklace</td><td class="num">34</td><td class="num">₹629</td><td class="num">₹419–996</td></tr>
+        <tr><td>Bracelet</td><td class="num">31</td><td class="num">₹734</td><td class="num">₹419–1,679</td></tr>
+        <tr><td>Ring</td><td class="num">22</td><td class="num">₹314</td><td class="num">₹314–681</td></tr>
+        <tr><td>Earring</td><td class="num">14</td><td class="num">₹708</td><td class="num">₹314–839</td></tr>
+        <tr><td>Waist chain</td><td class="num">10</td><td class="num">₹749</td><td class="num">₹749</td></tr>
+        <tr><td>Statement cuff</td><td class="num">7</td><td class="num">₹681</td><td class="num">₹681</td></tr>
+        <tr><td>Arm cuff</td><td class="num">7</td><td class="num">₹629</td><td class="num">₹629</td></tr>
+        <tr><td>Anklet</td><td class="num">2</td><td class="num">₹576</td><td class="num">₹576</td></tr>
+        <tr><td>Watch</td><td class="num">1</td><td class="num">₹1,259</td><td class="num">₹1,259</td></tr>
+        <tr><td><b>All</b></td><td class="num"><b>128</b></td><td class="num"><b>₹681</b></td><td class="num"><b>₹314–1,679</b></td></tr>
+      </table>
+    </div>
+    <div>
+      <table>
+        <tr><th>Price band</th><th class="num">Items</th><th class="num">Share</th></tr>
+        <tr><td>Under ₹400</td><td class="num">16</td><td class="num">13%</td></tr>
+        <tr><td>₹400–599</td><td class="num">33</td><td class="num">26%</td></tr>
+        <tr><td>₹600–799</td><td class="num">67</td><td class="num">52%</td></tr>
+        <tr><td>₹800–999</td><td class="num">10</td><td class="num">8%</td></tr>
+        <tr><td>₹1,000+</td><td class="num">2</td><td class="num">2%</td></tr>
+      </table>
+      <table class="kv">
+        <tr><td>Existing offers</td><td>Free gift above ₹999; extra 10% off above ₹1,999 (tested: ₹3,092 → ₹2,782.80)</td></tr>
+        <tr><td>Hero product</td><td>Marble Kada Bangles Set, ₹1,679</td></tr>
+      </table>
+    </div>
+  </div>
+
+  <h3>AOV levers</h3>
+  <ul>
+    <li><b>1 item</b> ≈ ₹630–680, below the ₹999 free-gift line.</li>
+    <li><b>2 items</b> ≈ ₹1,260–1,360, which clears the free gift. <b>This is the realistic AOV target.</b></li>
+    <li><b>3 items</b> ≈ ₹1,900–2,050, close to the ₹1,999 extra-10% tier. A stretch goal.</li>
+    <li>Build 2-item "Complete the Look" combos at ₹999–1,399 (e.g. necklace + earrings) and lead ads with the ₹999 free gift.</li>
+  </ul>
+
+  <h3>Break-even scenarios (margin still to be confirmed by Adora)</h3>
+  <table>
+    <tr><th>AOV</th><th>Margin 50%</th><th>Margin 60%</th><th>Margin 70%</th></tr>
+    <tr><td>₹768 (today)</td><td>Max CPA ₹314 · BE ROAS 2.45</td><td>Max CPA ₹391 · BE ROAS 1.96</td><td>Max CPA ₹468 · BE ROAS 1.64</td></tr>
+    <tr class="hl"><td>₹1,300 (target)</td><td>Max CPA ₹580 · BE ROAS 2.24</td><td>Max CPA ₹710 · BE ROAS 1.83</td><td>Max CPA ₹840 · BE ROAS 1.55</td></tr>
+  </table>
+  <p class="muted">Assumes ~₹70 per order for shipping and payment fees. Jewellery brands typically pay ₹400–700 per purchase on Meta, so at today's AOV paid ads are break-even at best. Raising AOV is what makes ₹30k/month workable.</p>
+</section>
+
+<!-- 12. WORKED / DIDN'T -->
+<section>
+  <h2>12. What worked vs what didn't</h2>
+  <div class="two">
+    <div class="box green">
+      <b class="t">Worked ✅</b>
+      <ul>
+        <li>The September creative: 5.79% link CTR, ₹1.80 CPC (benchmark ~1–1.5% CTR)</li>
+        <li>Existing organic posts used as ads, especially the collab post</li>
+        <li>235 add-to-carts at ₹18.85. The product draws interest.</li>
+        <li>Women 25–34 at ₹11.40 per add-to-cart</li>
+        <li>Open (broad) targeting beat interest targeting on cost per click</li>
+        <li>Low frequency (max 2.1). Fatigue wasn't the issue.</li>
+        <li>Storefront tracking + CAPI already sending events</li>
+        <li>Repeat customer and a 3-item order show bundles can work</li>
+        <li>Free-gift and 10%-off offers already live on site</li>
+      </ul>
+    </div>
+    <div class="box red">
+      <b class="t">Didn't work ❌</b>
+      <ul>
+        <li>No Purchase tracking; never optimised for Purchase</li>
+        <li>Same creative copied across 3 ad sets; duplicate campaigns</li>
+        <li>Location, age and interests different in every campaign</li>
+        <li>Advantage+ on with interests, so the targeting wasn't enforced</li>
+        <li>Gender never locked: 59% of spend on men</li>
+        <li>20+ broad lifestyle interests (cosmetics, nails, skincare, Myntra…)</li>
+        <li>Only 4 South states in the latest campaign</li>
+        <li>Awareness reach at 0.02% CTR</li>
+        <li>Dinner Date video: 0.27% CTR on ₹2,200</li>
+        <li>1–4 day bursts; never left learning</li>
+        <li>Homepage landing: ~60% of clicks lost</li>
+        <li>Multi-advertiser on, no UTMs, partnership ad off</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- 13. DO / DON'T -->
+<section>
+  <h2>13. Relaunch rules: do vs don't</h2>
+  <table>
+    <tr><th style="width:50%">Do</th><th>Don't</th></tr>
+    <tr><td>Optimise for <b>Purchase</b> only (after the Pixel/CAPI fix)</td><td>Optimise for reach, View content or Add to cart</td></tr>
+    <tr><td><b>1 prospecting + 1 retargeting campaign</b></td><td>Duplicate campaigns or several campaigns with the same default name</td></tr>
+    <tr><td><b>1 ad set with 4–6 different creatives</b></td><td>Copy the same creative into several ad sets</td></tr>
+    <tr><td><b>One fixed location set:</b> Tier 1 + Tier 2 cities</td><td>Switch between metros, South states and single cities</td></tr>
+    <tr><td><b>Lock women, 22–45 as controls</b></td><td>Leave gender and age as "suggestions"</td></tr>
+    <tr><td>Broad audience, no interests; let Purchase data guide Meta</td><td>Stack 20+ lifestyle interests, or mix interests with Advantage+ audience</td></tr>
+    <tr><td>Advantage+ settings consistent across campaigns</td><td>Advantage+ on in one campaign, off in the next</td></tr>
+    <tr><td>Run continuously; no edits for the first 3–4 days</td><td>Stop after 1–4 days</td></tr>
+    <tr><td>Send traffic to product / collection pages</td><td>Send traffic to the 12 MB homepage</td></tr>
+    <tr><td>Run collab posts as <b>partnership ads</b></td><td>Run collab posts as normal ads</td></tr>
+    <tr><td>Multi-advertiser ads <b>off</b>; UTMs on every ad</td><td>Show the brand next to competitors; run without UTMs</td></tr>
+    <tr><td>Clear names: <code>ADR | Prospecting | Purchase | Nov26</code></td><td>"interset", "New Sales ad set", seasonal audiences reused off-season</td></tr>
+  </table>
+</section>
+
+<!-- 14. STRATEGY -->
+<section>
+  <h2>14. Relaunch strategy (₹30,000/month)</h2>
+  <h3>14.1 Before any spend</h3>
+  <ol>
+    <li>Confirm billing is clear (the "Payment error" label in Ads Manager).</li>
+    <li>Pixel + CAPI fix and test Purchase (our add-on).</li>
+    <li>Archive all old campaigns; review the unpublished edits on "New Sales ad".</li>
+    <li>Agree 2–3 combos (₹999–1,399) and bestsellers with Adora.</li>
+    <li>Brief Adora's team on creatives (references below).</li>
+  </ol>
+
+  <h3>14.2 Campaign structure (~₹1,000/day)</h3>
+  <table>
+    <tr><th>Campaign</th><th class="num">Budget</th><th>Optimise for</th><th>Audience</th><th>Creatives</th></tr>
+    <tr><td><b>Prospecting – Sales</b></td><td class="num">₹700/day (~₹21,000)</td><td>Purchase</td><td>Women 22–45 (locked), Tier 1 + Tier 2 cities, no interests</td><td>4–6 different creatives in one ad set</td></tr>
+    <tr><td><b>Retargeting – Sales</b></td><td class="num">₹200/day (~₹6,000)</td><td>Purchase</td><td>Product viewers + add-to-carts (14 days), IG/FB engagers (30 days); exclude buyers (30 days)</td><td>Catalog ads + reviews / offer creative</td></tr>
+    <tr><td><b>Test budget</b></td><td class="num">₹100/day (~₹3,000)</td><td>Purchase</td><td>Weeks 1–2: extra creatives. Weeks 3–4: men 22–34 gifting test (only after tracking is verified)</td><td>2–3 creatives</td></tr>
+  </table>
+  <p><b>Locations (Tier 1 + Tier 2):</b> Delhi NCR, Mumbai, Bengaluru, Hyderabad, Chennai, Pune, Kolkata, Ahmedabad, Jaipur, Chandigarh, Lucknow, Indore. Suits the premium audience and lowers COD/return risk.<br>
+  <b>Placements:</b> Advantage+ placements, reviewed after week 1 for low-quality placements (e.g. Audience Network).</p>
+
+  <h3>14.3 Creative brief (references from us, production by Adora's team)</h3>
+  <table>
+    <tr><th>#</th><th>Angle</th><th>Format</th><th>For</th></tr>
+    <tr><td>1</td><td>Tennis bracelet collab post, run as a <b>partnership ad</b></td><td>Existing post</td><td>All</td></tr>
+    <tr><td>2</td><td>"You came for a quick look… and fell in love" reel</td><td>Existing reel</td><td>All</td></tr>
+    <tr><td>3</td><td>"Packed with love, made to sparkle" (packaging / ASMR feel)</td><td>Existing reel</td><td>22–30</td></tr>
+    <tr><td>4</td><td>Founder talking head: why Adora, quality, anti-tarnish</td><td>New reel</td><td>25–45</td></tr>
+    <tr><td>5</td><td>Storytelling: office to dinner with one combo</td><td>New reel</td><td>Working women</td></tr>
+    <tr><td>6</td><td>Price reveal: "looks premium, costs ₹X" + free gift above ₹999</td><td>New reel / static</td><td>22–34</td></tr>
+    <tr><td>7</td><td>Customer try-on + reviews</td><td>UGC reel / static</td><td>Retargeting</td></tr>
+  </table>
+
+  <h3>14.4 Optimisation rules</h3>
+  <ul>
+    <li>No edits for the first 3–4 days.</li>
+    <li>Kill a creative after ₹300 spent if link CTR is below 0.8% and there are no add-to-carts.</li>
+    <li>Scale winners by 20% every 3 days while cost per purchase is on target.</li>
+    <li>Refresh 2–3 creatives every 2 weeks; watch CPM and frequency (the September campaign saturated in 4 days).</li>
+  </ul>
+
+  <h3>14.5 Month-1 targets</h3>
+  <table>
+    <tr><th>Metric</th><th>Target</th></tr>
+    <tr><td>Link CTR</td><td>&gt; 1.5%</td></tr>
+    <tr><td>CPC (link)</td><td>&lt; ₹10</td></tr>
+    <tr><td>Click → product view</td><td>&gt; 70%</td></tr>
+    <tr><td>Add to cart → purchase</td><td>&gt; 15%</td></tr>
+    <tr><td>AOV</td><td>₹1,100+ in month 1 → ₹1,300 in month 2</td></tr>
+    <tr><td>Cost per purchase</td><td>&lt; ₹450 in month 1, rising towards ₹600 as AOV rises</td></tr>
+    <tr><td>Purchase ROAS</td><td>1.8–2.0+ (confirm once margin is known)</td></tr>
+  </table>
+
+  <h3>14.6 First month, week by week</h3>
+  <table>
+    <tr><th>Week</th><th>Focus</th></tr>
+    <tr><td>1</td><td>Tracking fix, billing check, combos agreed, creative brief sent</td></tr>
+    <tr><td>2</td><td>Launch prospecting + retargeting; no edits for 4 days</td></tr>
+    <tr><td>3</td><td>Cut losing creatives, add 2 new ones, start gifting test</td></tr>
+    <tr><td>4</td><td>Scale winners 20%, review, plan month 2 (₹40–50k if ROAS &gt; 1.5)</td></tr>
+  </table>
+</section>
+
+<!-- 15. NEXT STEPS -->
+<section>
+  <h2>15. Next steps &amp; open questions</h2>
+  <h3>Next steps</h3>
+  <table>
+    <tr><th>#</th><th>Step</th><th>Owner</th><th>Status</th></tr>
+    <tr><td>1</td><td>Gather remaining data (this audit + client answers below)</td><td>CTRL the Funnel</td><td><span class="pill a">In progress</span></td></tr>
+    <tr><td>2</td><td>Clear billing / payment error</td><td>Adora</td><td><span class="pill a">To check</span></td></tr>
+    <tr><td>3</td><td>Pixel + CAPI: Shopify channel, remove manual InitiateCheckout and second pixel, test Purchase</td><td>CTRL the Funnel</td><td><span class="pill a">Planned, not started</span></td></tr>
+    <tr><td>4</td><td>Website flags: video compression, product URL fix, WhatsApp button</td><td>Adora website team</td><td><span class="pill a">To share</span></td></tr>
+    <tr><td>5</td><td>SEO flags: homepage H1, image alt text</td><td>Adora SEO person</td><td><span class="pill a">To share</span></td></tr>
+    <tr><td>6</td><td>Creative brief + references</td><td>CTRL the Funnel → Adora team</td><td><span class="pill a">To share</span></td></tr>
+    <tr><td>7</td><td>Archive old campaigns, build the new structure, launch</td><td>CTRL the Funnel</td><td><span class="pill a">After steps 2–3</span></td></tr>
+  </table>
+
+  <h3>Questions for Adora</h3>
+  <ol>
+    <li>Gross margin or cost per piece (needed for exact break-even CPA and ROAS)</li>
+    <li>Top 5 bestsellers, and approval for 2–3 combos at ₹999–1,399</li>
+    <li>Whose is the second pixel (2574268983010338)? Who are the users the dataset was shared with on 2 Sep?</li>
+    <li>Who is Piyush, and who made the unpublished edits on "New Sales ad"?</li>
+    <li>Where did the Feb–Mar ads send traffic (this store, or an earlier one)?</li>
+    <li>What caused the 22–25 Oct traffic spike?</li>
+    <li>Are orders #1008 and #1011 internal or known contacts? What happened with #1010 (COD)?</li>
+    <li>Is the WhatsApp number on the ads ("Shweta") the right business contact?</li>
+    <li>Who will shoot founder and ASMR content, and how fast can new creatives be delivered?</li>
+  </ol>
+  <div class="footer-note">Prepared by CTRL the Funnel · 19 Nov 2026 · Figures from Meta Ads Manager, Events Manager, Shopify and a live site audit. ROAS in the Meta export is based on product-view value and is not used for decisions in this document.</div>
+</section>
+
+</body>
+</html>

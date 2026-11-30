@@ -1,0 +1,17 @@
+# Timeline (newest at the bottom; add a row for every new event)
+
+| Date | Brand | What happened | Decided / next |
+|---|---|---|---|
+| 19 Nov 2026 | Both | Orientation call with Himanshu; access given. Notes: audience, CAPI/Pixel, PDP, AOV, competitors, ad budget 30–50k (30k in month 1), creative styles (ASMR, founder talking head, storytelling) | Audit first. Adora first, Vistaar second |
+| 19 Nov | Adora | Meta export (Dec 2025 – Nov 2026) analysed; Ads Manager settings reviewed from screenshots; website audited live (2 pixels firing, heavy homepage); Shopify orders checked | Audit PDF made; meeting summary and WhatsApp points drafted |
+| 20 Nov | Both | Update drafted for Himanshu (audit progress, needs, budget). Vistaar ad account not visible to Abhay's login (it's in Himanshu's personal account). First Vistaar export turned out to be a different account | Asked for access via Ad account roles. Full audit and plan to share |
+| 21 Nov | Vistaar | Correct Vistaar exports (v1 + v2, Aug 2024 – Nov 2026) analysed: ₹4.59L spent, 54% in one mixed campaign, corporate ₹758/lead, ~30% non-customer spend | Combined audit doc for both brands |
+| 21 Nov | Adora | Pixel/CAPI investigation: FB&IG app installed; custom "Meta Purchase Events" pixel duplicating events; **root cause found**: the app sends data to Adora Accessories pixel 2574, but the ads ran on 1986 | Plan: fix the connection, then a test order |
+| 21 Nov | Both | Doc for Himanshu: findings for both accounts + website review with screenshots + what we need + next steps (pixel targeted by 24 Nov; creatives needed as backup). WhatsApp update sent in a "lots done" tone | Retargeting questioned (no audience yet); ask him about locations |
+| 23 Nov | Adora | Business holding the ad account turns out to be "Podcast Studio". Shared 1986 to Accessories; the Shopify app still wouldn't list it. 2574 confirmed strong. Ad account share blocked by "Verify account" on Himanshu's login | Paused for his consent and code. Meeting flow and update message given |
+| 24 Nov | Adora | Himanshu's developer asked for one doc to hand his team. Built the Website + SEO + Ad Creative Brief: 7 website fixes with before/after screenshots, SEO, creative types, Ad Library references from known brands. No live changes made | Sent via Himanshu |
+| 25 Nov | Adora | Split into a Website & SEO Fix Guide (dev team) and an Ad Creative Guide (creative team) | — |
+| 28 Nov | Both | Himanshu on WhatsApp: SEO almost done; creative team will get back after approval; wants a meeting link, an update on Vistaar partial access, and the Vistaar account analysis | — |
+| 30 Nov | Adora | With Himanshu's SMS code: account verified → ad account shared to Accessories → **pixel 2574 connected to ad account 684251521142531** → custom pixel disconnected → Data Advisor test passed (PageView/ViewContent/ATC); catalogue matched 82.8%. 1986 still fires from old theme code | Test order (COD, then cancel); 48h check; dev team removes the 1986 snippet |
+| 30 Nov | Vistaar | Browser check: Abhay's login still can't open 424916374700715 → we use Himanshu's own login instead. Himanshu's call notes: corporate CPL cut by splitting ad sets; fast converters are R&R/townhall/quarterly/FY-end; leads arrive "blank" | Vistaar Meta Ads Plan doc (2 corporate ad sets + social on WhatsApp, qualifying form, call script, lead stages). WhatsApp update + meeting talk track given |
+| 1 Dec | Both | Everything packaged into this repo | Next: Adora test order; meeting with Himanshu; get creatives + Vistaar inputs; launch |
