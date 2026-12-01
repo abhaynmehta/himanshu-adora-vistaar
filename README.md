@@ -21,8 +21,9 @@ Claude Code: clone the repo and run `claude` inside it. `CLAUDE.md` loads automa
 ```
 CLAUDE.md                 rules, people, file map (read first)
 PROJECT_INSTRUCTIONS.md   paste into a claude.ai Project
-context/                  engagement, adora, vistaar, timeline, open-items, lessons
-audits/                   full Meta audit for both accounts (md + docx), Adora audit (pdf + html)
+context/                  engagement, adora, vistaar, timeline, open-items, lessons, next-steps
+audits/                   full Meta audit (Nov) + settings-level teardowns from the live API (Dec)
+research/                 competitors, simple plays, tools worth buying
 deliverables/             every doc sent to Himanshu or his teams, as text (+ original .docx)
 data/                     raw Meta exports (xlsx) + Himanshu's bestseller sheet
 conversations/            full chat history with Claude (user + Claude text, no tool logs)

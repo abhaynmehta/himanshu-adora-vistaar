@@ -1,6 +1,6 @@
 # Himanshu job: Adora.style + Vistaar Events (Claude instructions)
 
-Read this first in every new chat. It tells you who is who, the rules, and where everything lives.
+Read this first in every new chat. It tells you who is who, the rules, and where everything lives. **Then read `HANDOFF.md`** for where the work stands right now.
 
 ## The 30-second context
 - **The job:** a part-time paid role (₹15,000/month) with **Himanshu Sachan**, who owns two brands:
@@ -8,7 +8,8 @@ Read this first in every new chat. It tells you who is who, the rules, and where
   - **Vistaar Events / Vistaar Media**: corporate and social events plus a podcast studio. Lead generation. **Priority 2.** Ad budget ₹30k/month.
 - **Scope:** Meta ads run hands-on (strategy, setup, running, optimisation, reporting), plus Pixel/CAPI tracking as an add-on.
   - Not in scope: creatives, SEO or website work. Himanshu's own teams do those; we only brief them, give references and flag problems.
-- **Status on 1 Dec 2026:** audits done, Adora tracking fixed, briefs sent to his website and creative teams, Vistaar plan made. No ads live yet: launch waits on creatives and the Adora test order.
+- **Status on 1 Dec 2026:** audits done, Adora tracking fixed, briefs sent to his website and creative teams, Vistaar plan made. **Both ad accounts have hit their spending limit, so delivery has stopped.** Old campaigns must be paused before billing is fixed. Launch waits on creatives, the Adora test order and Vistaar inputs. Roadmap: `context/next-steps.md`.
+- **Live data access:** the Meta Ads connector (Composio, Himanshu's login) can read both accounts directly. Pull fresh numbers instead of relying on old exports, and never change anything in the accounts without a human's OK.
 
 ## People
 | Person | Role |
@@ -47,6 +48,9 @@ Read this first in every new chat. It tells you who is who, the rules, and where
 | What's pending and who owes it | `context/open-items.md` |
 | Lessons and patterns learned | `context/lessons.md` |
 | Full audit numbers, both accounts | `audits/Adora_Vistaar_Meta_Audit_Nov2026.md` |
+| Settings-level teardown from the live API (1 Dec) | `audits/Adora_Campaign_Teardown_Dec2026.md`, `audits/Vistaar_Campaign_Teardown_Dec2026.md` |
+| Competitors, simple plays, tools to buy | `research/Competitors_and_Tools_Dec2026.md` |
+| What to do next, in order | `context/next-steps.md` |
 | Docs already sent to Himanshu or his teams (as text) | `deliverables/*.md` (originals in `deliverables/original-files/`) |
 | Raw Meta exports and Himanshu's bestseller sheet | `data/` |
 | Full chat history (every discussion, message drafted, step taken) | `conversations/` |

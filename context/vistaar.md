@@ -69,3 +69,22 @@ Full tables: Part 1 of `../audits/Adora_Vistaar_Meta_Audit_Nov2026.md`.
 - The cities they take events in
 - Website link and who manages it
 - Name of the person who calls leads
+
+## Live account pull (1 Dec 2026)
+Full detail: `../audits/Vistaar_Campaign_Teardown_Dec2026.md`.
+- **Account spending limit reached** (₹4,73,483.08); ₹22 spent on 1 Dec, so delivery has stopped.
+- **32 campaigns marked ACTIVE**; 6 spent in the last 30 days. Spend continued on the old structure: Jul ₹33k, Aug ₹35.9k, Sep ₹27.6k, Oct ₹36.3k, Nov ₹21.8k.
+- **Last 30 days:**
+  - ₹21,856 spent. Customer campaigns ₹20,492 → 44 leads (₹466).
+  - **Corporate ₹6,063 → 3 leads (₹2,021).** Its targeting was 13 HR/event job titles in a 16 km pin, at CPM ₹449–765; 3 test ads got 0 leads.
+  - Best: baby shower ₹247/lead (CPM ₹67), wedding ₹288.
+  - Facebook Reels, Stories and in-stream: ₹2,638 for 0 leads. Instagram brought 95% of leads; IG Stories had the cheapest CPM (₹114).
+- **Social ad sets share one 23-interest list** (interior design, banquet, founder, birthdays, MICE…), with Advantage+ audience ON and 2–3 km pins.
+- **Ad issues:**
+  - "Get offer" CTA with no offer.
+  - A live ad's copy reads "Christmas marketing Campaign".
+- **Himanshu's note: "location – Bangalore (exact locations)"**, so use pins. Widen them to 5–8 km on office clusters for corporate, and ask him for the list.
+- **Messages sent 1 Dec:**
+  - Launch on instant forms + WhatsApp first; the website enquiry page + pixel is optional, his call.
+  - Both-account update.
+  - Plan doc sent in its edited version (`../deliverables/original-files/Vistaar_Meta_Ads_Plan_SENT_v2.docx`).

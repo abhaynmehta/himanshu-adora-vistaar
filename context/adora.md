@@ -92,3 +92,23 @@ Full detail: `../audits/Adora_Vistaar_Meta_Audit_Nov2026.md` and the PDF.
 - Who "Piyush" is; who left unpublished edits on "New Sales ad"
 - Is the Adora Accessories pixel used anywhere else (now moot; we use it)
 - Locations to target; the creative delivery date
+
+## Live account pull (1 Dec 2026)
+Full detail: `../audits/Adora_Campaign_Teardown_Dec2026.md`.
+- **"Payment error" = account spending limit reached:** ₹9,806.15 limit vs ₹9,806.17 spent, with a prepaid balance of ₹0. Delivery has been stopped since mid-Oct.
+- **3 campaigns are still ACTIVE** (Ear Rings "piyush", 2 × New Sales), ₹1,900/day in total. They run on **old pixel 1986**, optimise for ATC/Content View and have no gender lock (except Ear Rings). **Pause them before billing is fixed.**
+- **Correction to the 21 Nov audit:** Feb–Mar campaigns did optimise for Purchase, but on pixel 1986, which never got a Purchase event. Ear Rings did lock women only, but it never delivered.
+- **Settings found on every ad set:**
+  - Advantage+ audience ON (so age, gender and interests were only suggestions)
+  - location type includes "recent" (travellers)
+  - attribution includes 1-day engaged view
+  - no UTMs on any ad
+- **Ads:**
+  - "Propose Day" status posts with **no link or CTA** ran in Sales campaigns.
+  - The tennis bracelet ad said "DM us to order" on a website-sales ad.
+  - The Holi copy claims "water-resistant", which the Creative Guide bans.
+  - Ear Rings had every Advantage+ creative enhancement ON (templates, touch-ups) and went to a collection page.
+  - Multi-advertiser was ON for the Sep and Oct ads.
+- **Best ever: "Crystal Leaf Tulip Bracelet"** (Sep): all-India broad, all placements, ₹49 CPM, 6.19% link CTR, ₹0.80 per click, 62.5% 3s hook, 133 ATC at ₹13.
+  - The Instagram-only 8-metro twin cost ₹408 CPM and ₹26 per ATC. **Broad beat narrow by 8× on CPM.**
+- **235 ATC → ~1 order:** the leak is checkout and the website, not the ads.

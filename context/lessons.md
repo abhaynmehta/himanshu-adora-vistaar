@@ -28,3 +28,10 @@
 - Keep one chat per stream (audit/campaigns vs pixel) so context doesn't mix.
 - Deliver docs in chat for download rather than saving them on a shared laptop.
 - Verify every number against the source before it goes into a client doc (e.g. 235 add-to-carts vs ~4 orders, not rounded guesses).
+
+## Added 1 Dec 2026 (live API pull)
+- Check the **account spending limit** before anything else. Meta shows a hit limit as a vague "Payment error" and stops all delivery.
+- **Pause old ACTIVE campaigns before the owner fixes billing**, or they restart the old setup instantly.
+- Read the API, not just the export: the export hid that status posts ran with no link, that "DM to order" copy sat on a website-sales ad, and that Advantage+ creative enhancements could alter the product's look.
+- Job-title/HR targeting for Indian B2B pushed CPM to ₹450–765. Qualify with the form and the creative, not the targeting.
+- Facebook Reels and Stories can quietly take 10%+ of spend for 0 leads. Check the placement breakdown weekly.
