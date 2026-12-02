@@ -12,7 +12,7 @@ Start with `CLAUDE.md` (rules and people), then this file, then `context/next-st
 - **Launch** waits on: Adora creatives + test order + margins; Vistaar videos + prices + exact Bangalore locations + the lead caller.
 
 ## Do next (in order)
-1. Send Himanshu the update. Draft is in `conversations/chat-3_live-meta-api-teardown.md`; adjust it to cover both accounts' limits.
+1. Send Himanshu the update. **Redrafted 2 Dec for both accounts' limits:** `conversations/chat-4_resume-billing-and-pauses.md` (also has Shipra's pause checklist).
 2. With his OK: pause the old campaigns (Adora 3, Vistaar 32) and discard drafts.
 3. Himanshu raises or removes both spending limits and tops up; he also completes "Verify who's behind your ads".
 4. Adora: test order → Purchase visible on 2574 → 48-hour check.
@@ -32,6 +32,7 @@ Start with `CLAUDE.md` (rules and people), then this file, then `context/next-st
 ## Access for the next session
 - **Meta Ads (live read):** Composio `metaads` connection on Himanshu's Facebook login. Use it to pull fresh numbers. **Never change anything in an account without a human's OK.**
 - **GitHub:** Composio `github` connection as abhaynmehta commits to this repo. Alternatively, install the Claude GitHub App on the repo so a cloud session can `git push`.
+- **2 Dec note:** a Claude Code cloud session may not have the Composio Meta connector attached. Check before promising live numbers. The Shopify connector seen there was a different store, not Adora.
 - **Meta Ad Library:** open it from a laptop; facebook.com wasn't reachable from the cloud session.
 
 ## File map for the 1 Dec work

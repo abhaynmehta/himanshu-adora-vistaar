@@ -2,6 +2,8 @@
 
 ## Both: blockers found 1 Dec
 - [ ] Himanshu's OK to pause the 3 ACTIVE Adora campaigns (pixel 1986) and the 32 ACTIVE Vistaar campaigns; discard drafts · Abhay → Shipra
+  - 2 Dec proposal: on Vistaar keep the baby shower (Seemanta) and wedding ([29]) ads ON as a bridge till the new campaigns launch; hiring ads and drafts wait for his answer. Message + checklist: `conversations/chat-4_resume-billing-and-pauses.md`
+- [ ] Ask Himanshu: is anyone on his side running the Vistaar campaigns now? Should the hiring ads keep running? · Abhay
 - [ ] Raise/remove the account spending limit + top up on BOTH ad accounts (do it **after** the pauses) · Himanshu
 - [ ] "Verify who's behind your ads" banner in Ads Manager · Himanshu
 - [ ] Tools to propose to Himanshu: Judge.me, Razorpay Magic Checkout, Interakt/Wati (see research/Competitors_and_Tools_Dec2026.md) · Abhay
